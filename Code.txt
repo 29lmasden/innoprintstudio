@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InnoPrintStudio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; color: #222; }
+    header { background: #111; color: #fff; padding: 20px; text-align: center; }
+    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+    .card { background: #fff; border-radius: 8px; padding: 15px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    footer { background: #111; color: #aaa; text-align: center; padding: 20px; }
+    .counter { font-size: 14px; margin-top: 10px; color: #ccc; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>InnoPrintStudio</h1>
+  <p>Custom 3D Printed Products</p>
+  <div class="counter">Visitors: <span id="visitCount">0</span></div>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>InnoPrintStudio creates high-quality 3D printed products designed for creativity, utility, and innovation. This website showcases our full catalog. Ordering and payments will be added soon.</p>
+</section>
+
+<section>
+  <h2>Products</h2>
+  <div class="products">
+    <div class="card">Product Placeholder #1</div>
+    <div class="card">Product Placeholder #2</div>
+    <div class="card">Product Placeholder #3</div>
+    <div class="card">Add up to 300+ products easily</div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email or social links will go here.</p>
+</section>
+
+<footer>
+  <p>© 2026 InnoPrintStudio</p>
+</footer>
+
+<script>
+  // Simple visitor counter (local device only)
+  let count = localStorage.getItem('visitCount');
+  if (!count) {
+    count = 0;
+  }
+  count++;
+  localStorage.setItem('visitCount', count);
+  document.getElementById('visitCount').innerText = count;
+</script>
+
+</body>
+</html>
